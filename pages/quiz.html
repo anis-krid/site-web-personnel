@@ -1,0 +1,60 @@
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Quiz web · Anis Krid</title>
+    <link rel="stylesheet" href="../style.css" />
+    <script src="../scripts/quiz.js" defer></script>
+  </head>
+
+  <body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
+
+    <header class="top">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="../images/logo.svg" alt="" />
+        <span class="brand-name">Anis Krid</span>
+      </a>
+
+      <nav aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="parcours.html">Parcours</a>
+        <a href="competences.html">Compétences</a>
+        <a href="experiences.html">Expériences</a>
+        <a href="evenements.html">Événements</a>
+        <a href="matieres.html">Matières</a>
+        <a href="passions.html">Passions</a>
+        <a href="quiz.html" aria-current="page">Quiz</a>
+        <a href="contact.html">Contact</a>
+        <a href="temoignage.html">Témoignage IIT</a>
+      </nav>
+    </header>
+
+    <main id="contenu">
+      <section class="hero">
+        <p class="eyebrow">Quiz interactif · 10 questions</p>
+        <h1>Les bases du Web</h1>
+        <p class="lead">
+          Testez vos connaissances. Choisissez une réponse par question, puis
+          validez pour voir votre note et les corrections.
+        </p>
+      </section>
+
+      <form id="quiz-form" class="quiz"></form>
+
+      <section
+        id="resultat"
+        class="panel result"
+        aria-live="polite"
+        hidden
+      ></section>
+    </main>
+
+    <footer>
+      <span>© 2026 Anis Krid</span>
+      <a href="contact.html">Me contacter</a>
+    </footer>
+  </body>
+</html>

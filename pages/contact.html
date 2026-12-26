@@ -1,0 +1,102 @@
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact · Anis Krid</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+
+  <body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
+
+    <header class="top">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="../images/logo.svg" alt="" />
+        <span class="brand-name">Anis Krid</span>
+      </a>
+
+      <nav aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="parcours.html">Parcours</a>
+        <a href="competences.html">Compétences</a>
+        <a href="experiences.html">Expériences</a>
+        <a href="evenements.html">Événements</a>
+        <a href="matieres.html">Matières</a>
+        <a href="passions.html">Passions</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a href="temoignage.html">Témoignage IIT</a>
+      </nav>
+    </header>
+
+    <main id="contenu">
+      <section class="hero">
+        <p class="eyebrow">Portfolio personnel · Génie informatique</p>
+        <h1>Me contacter</h1>
+        <p class="lead">Une question ou une proposition ? Écrivez-moi.</p>
+      </section>
+
+      <section class="panel">
+        <p>
+          Remplissez le formulaire pour envoyer votre message directement à
+          Anis.
+        </p>
+
+        <form
+          id="contact-form"
+          action="mailto:aniskrid750@gmail.com"
+          method="GET"
+        >
+          <input
+            type="hidden"
+            name="subject"
+            value="Message depuis le portfolio d’Anis Krid"
+          />
+
+          <label for="nom">Nom</label>
+          <input id="nom" name="name" autocomplete="name" required />
+
+          <label for="email">Votre e-mail</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            required
+          />
+
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="6"
+            required
+          ></textarea>
+
+          <button class="button" type="submit">Préparer l’e-mail</button>
+
+          <p class="muted">
+            Le bouton ouvre Gmail avec le message préparé. Vérifiez-le puis
+            appuyez sur « Envoyer ».
+          </p>
+        </form>
+
+        <p
+          id="contact-status"
+          class="form-status"
+          role="status"
+          aria-live="polite"
+        ></p>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 Anis Krid</span>
+      <a href="contact.html">Me contacter</a>
+    </footer>
+
+    <script src="../scripts/contact.js" defer></script>
+  </body>
+</html>
